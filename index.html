@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>AgeCalc — Age & Date Calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">🎂 Age<span class="accent">Calc</span></h1>
+    <div class="input-section">
+        <label>Date of Birth</label>
+        <input type="date" id="dob" class="date-input" onchange="calculate()">
+    </div>
+    <div class="result-cards" id="results"></div>
+    <div class="breakdown" id="breakdown"></div>
+    <div class="next-bday" id="next-bday"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
